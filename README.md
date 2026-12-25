@@ -19,7 +19,7 @@
 **[Is Adversarial Vulnerability a Real Trade-Off in LoRA Fine-Tuned Models?](https://doi.org/10.1109/SoutheastCon63549.2026.11476532)**<br>
 With Jonathan Rusert, IEEE SoutheastCon 2026
 
-LoRA makes language models much cheaper to fine-tune. We tested whether it also makes them easier to attack. Mostly, it doesn't: across 54 head-to-head tests, LoRA did better in 27, full fine-tuning in 26, and one was a tie.
+LoRA makes language models much cheaper to fine-tune. We tested whether it also makes them easier to attack. Mostly, it doesn't: across 54 head-to-head tests, full fine-tuning did better in 27, LoRA in 26, and one was a tie.
 
 [Master's thesis, Purdue University](https://doi.org/10.25394/PGS.29661128.v1) · [Models](https://huggingface.co/asm3515) · [Result tables](https://github.com/Asm3515/masters-thesis-peft-adversarial-robustness)
 
